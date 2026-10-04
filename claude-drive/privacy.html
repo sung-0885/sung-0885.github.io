@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 · claude-drive</title>
+<meta name="description" content="claude-drive 개인정보처리방침 (Privacy policy)">
+<style>
+  :root { --bg: #ffffff; --fg: #1f2328; --muted: #59636e; --line: #d1d9e0; --link: #0969da; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1117; --fg: #e6edf3; --muted: #9198a1; --line: #3d444d; --link: #4493f8; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 16px/1.7 system-ui, -apple-system, "Segoe UI", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  h2 { font-size: 1.1rem; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+  p, li { margin: 6px 0; }
+  .sub { color: var(--muted); margin: 0 0 24px; }
+  a { color: var(--link); }
+  code { font-family: ui-monospace, Consolas, monospace; font-size: .92em; word-break: break-all; }
+</style>
+</head>
+<body>
+<main>
+  <h1>개인정보처리방침</h1>
+  <p class="sub">claude-drive · 시행일 2026-10-04 · <a href="./">홈</a></p>
+
+  <h2>1. 누가, 무엇에 쓰나요</h2>
+  <p>claude-drive는 소유자 한 명이 자기 PC에서 자기 구글 드라이브로 파일을 올릴 때 쓰는 개인 도구입니다.
+     다른 사람에게 제공하지 않습니다.</p>
+
+  <h2>2. 접근하는 구글 사용자 데이터</h2>
+  <ul>
+    <li>권한은 <code>https://www.googleapis.com/auth/drive.file</code> 하나입니다. 이 도구가 만든 파일과 폴더에만 접근합니다.</li>
+    <li>로그인한 계정이 맞는지 확인하려고 그 계정의 이메일 주소를 읽습니다.</li>
+    <li>업로드가 제대로 됐는지 확인하려고 올린 파일의 이름, ID, 크기, MD5 체크섬을 읽습니다.</li>
+  </ul>
+
+  <h2>3. 데이터를 어떻게 쓰나요</h2>
+  <ul>
+    <li>소유자가 고른 파일을 드라이브의 <code>claude</code> 폴더에 올립니다. 이름이 같은 파일은 새 버전으로 바꿉니다.</li>
+    <li>소유자가 요청하면 이 도구가 올린 이전 버전 파일을 드라이브 휴지통으로 옮깁니다. 휴지통의 파일은 30일 안에 복구할 수 있습니다.</li>
+    <li>이 도구는 데이터를 광고, 판매, AI 모델 학습에 쓰지 않습니다.</li>
+  </ul>
+
+  <h2>4. 저장과 공유</h2>
+  <ul>
+    <li>운영하는 서버나 데이터베이스가 없습니다. 로그인 토큰은 소유자의 PC에만 저장됩니다.</li>
+    <li>데이터를 제3자에게 넘기지 않습니다. 소유자는 이 도구를 AI 코딩 도우미(Anthropic의 Claude Code)에서 실행하므로,
+        업로드 결과(파일 이름, 크기, 체크섬)가 그 도우미와의 대화에 표시되고 Anthropic의 정책에 따라 처리됩니다.</li>
+  </ul>
+
+  <h2>5. 접근 철회와 삭제</h2>
+  <p>Google 계정 → 보안 → 서드 파티 앱 및 서비스에서 claude-drive의 접근을 언제든 해제할 수 있습니다.
+     PC의 토큰 파일을 지워도 도구는 더 이상 드라이브에 접근하지 못합니다. 드라이브에 올라간 파일은 소유자의 드라이브에
+     그대로 남고, 소유자가 직접 지울 수 있습니다.</p>
+
+  <h2>6. Google API 서비스 사용자 데이터 정책</h2>
+  <p>claude-drive가 Google API에서 받은 정보를 사용하고 다른 앱으로 전송하는 방식은 제한적 사용(Limited Use)
+     요구사항을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 따릅니다.</p>
+
+  <h2>7. 문의</h2>
+  <p>GitHub <a href="https://github.com/sung-0885">sung-0885</a></p>
+
+  <h2>English summary</h2>
+  <p>claude-drive is used only by its owner. It requests the <code>drive.file</code> scope, reads the signed-in
+     email address to confirm the account, and reads the name, ID, size and MD5 checksum of the files it uploads to
+     verify them. Files go to the owner's Drive folder <code>claude</code>; on request, older versions it uploaded
+     are moved to the Drive trash. No server or database is operated, and the sign-in token is stored only on the
+     owner's PC. The tool does not sell data, share it with third parties, or use it for ads or to train AI models.
+     The owner runs the tool from an AI coding assistant (Anthropic's Claude Code), so upload results appear in
+     that conversation and are handled under Anthropic's policies. Access can be revoked at any time in the Google
+     Account security settings. claude-drive's use and transfer of information received from Google APIs adheres
+     to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User
+     Data Policy</a>, including the Limited Use requirements.</p>
+</main>
+</body>
+</html>
